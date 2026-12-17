@@ -1,0 +1,12 @@
+[Core]
+Name = PollFlows
+Module = poll_flows
+
+[Documentation]
+Description = Conversation flows related to polls.
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
