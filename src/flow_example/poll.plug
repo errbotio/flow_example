@@ -1,0 +1,12 @@
+[Core]
+Name = Poll
+Module = poll
+
+[Documentation]
+Description = Errbot plugin as a demonstrator for flows, implementing a polling feature.
+
+[Python]
+Version = 3
+
+[Errbot]
+min = 6.1.0
